@@ -1,0 +1,7 @@
+# Filebeat processor that splits Suricata's one-line text alerts into searchable fields.
+processors:
+  - dissect:
+      tokenizer: "%{suricata_time}  [**] [%{rule_id}] %{alert_signature} [**] [Classification: %{classification}] [Priority: %{priority}] {%{protocol}} %{source.ip}:%{source.port} -> %{dst_ip}:%{dst_port}"
+      field: "message"
+      target_prefix: ""
+      overwrite_keys: true
