@@ -59,6 +59,6 @@ The project design, starter scripts and detection rules came from the course, so
 
 ## About
 
-Group project for Security for Cloud and Internet of Things at Seneca Polytechnic, Summer 2026.
+Group project on cloud and IoT security, Summer 2026.
 
 **Mahir Vahora** · [github.com/mahirv099](https://github.com/mahirv099)
